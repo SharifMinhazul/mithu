@@ -1,0 +1,17 @@
+node_modules/
+data/
+.env
+.env.*
+!.env.example
+*.db
+*.db-shm
+*.db-wal
+*.log
+.wwebjs_auth/
+.wwebjs_cache/
+*.plist
+.DS_Store
+
+.release-work/
+.tap.txt
+*.tgz

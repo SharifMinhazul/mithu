@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Template only: not installed or loaded. README step 8 fills in __NODE__ and __PROJECT__. -->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>local.whatsapp-linear-assistant</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>__NODE__</string>
+    <string>__PROJECT__/src/cli.js</string>
+    <string>start</string>
+  </array>
+  <key>WorkingDirectory</key>
+  <string>__PROJECT__</string>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <dict>
+    <key>SuccessfulExit</key>
+    <false/>
+  </dict>
+  <key>ThrottleInterval</key>
+  <integer>120</integer>
+  <key>ExitTimeOut</key>
+  <integer>20</integer>
+  <key>LimitLoadToSessionType</key>
+  <string>Aqua</string>
+  <key>ProcessType</key>
+  <string>Background</string>
+  <key>Umask</key>
+  <integer>63</integer>
+  <key>StandardOutPath</key>
+  <string>__PROJECT__/data/service.log</string>
+  <key>StandardErrorPath</key>
+  <string>__PROJECT__/data/service.log</string>
+</dict>
+</plist>
